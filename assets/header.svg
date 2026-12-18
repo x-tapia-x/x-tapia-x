@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="270" viewBox="0 0 880 270" role="img" aria-labelledby="title desc">
+  <title id="title">Geison Tapia</title>
+  <desc id="desc">Técnico ASIR y estudiante de Desarrollo de Aplicaciones Web. De los sistemas al desarrollo.</desc>
+  <rect width="880" height="270" rx="8" fill="#142B3D"/>
+  <g stroke="#91B4D1" opacity=".18" fill="none">
+    <path d="M650 0V270M720 0V270M790 0V270M860 0V270M620 50H880M620 120H880M620 190H880M620 260H880"/>
+    <circle cx="755" cy="135" r="92"/>
+    <circle cx="755" cy="135" r="61"/>
+    <path d="M755 28V242M648 135H862"/>
+  </g>
+  <g font-family="monospace" font-size="12" letter-spacing="2" fill="#91B4D1">
+    <text x="36" y="38">GT / SISTEMAS Y DESARROLLO</text>
+    <text x="36" y="242">MADRID, ES</text>
+    <text x="842" y="242" text-anchor="end">DAW / APRENDIZAJE</text>
+  </g>
+  <path d="M36 55H844M36 218H844" stroke="#91B4D1" opacity=".35"/>
+  <text x="36" y="119" font-family="Georgia,serif" font-size="62" fill="#FAFAFC">Geison Tapia</text>
+  <text x="39" y="163" font-family="Georgia,serif" font-style="italic" font-size="28" fill="#B8D3E5">De los sistemas al desarrollo.</text>
+  <text x="39" y="193" font-family="Arial,sans-serif" font-size="14" fill="#FAFAFC">DESARROLLO WEB  /  SISTEMAS  /  AUTOMATIZACIÓN</text>
+  <g stroke="#B8D3E5" stroke-width="2"><path d="M755 126V144M746 135H764"/></g>
+</svg>
